@@ -564,11 +564,17 @@
     "status": "string"
   },
   "webhooks": {
+    "deleteAfter": "string",
     "event": "string",
     "id": "string",
     "message": "string",
+    "previousSecretExpiresAt": "string",
+    "signed": "boolean",
+    "signingSecret": "string",
+    "status": "string",
     "subscription": "object",
     "subscriptions": "array",
+    "suspendedAt": "string",
     "url": "string"
   }
 }
